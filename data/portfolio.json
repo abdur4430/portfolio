@@ -48,7 +48,7 @@
       "url": "",
       "repo": "",
       "group": "new",
-      "imageSrc": "",
+      "imageSrc": "/projects/inkling-studio.jpg",
       "id": "1"
     },
     {
@@ -63,7 +63,7 @@
       "url": "",
       "repo": "",
       "group": "new",
-      "imageSrc": "",
+      "imageSrc": "/projects/quill-harbor.jpg",
       "id": "2"
     },
     {
@@ -78,7 +78,7 @@
       "url": "",
       "repo": "",
       "group": "new",
-      "imageSrc": "",
+      "imageSrc": "/projects/pointwell.jpg",
       "id": "3"
     },
     {
@@ -93,7 +93,7 @@
       "url": "",
       "repo": "",
       "group": "new",
-      "imageSrc": "",
+      "imageSrc": "/projects/aquapure-analytics.jpg",
       "id": "4"
     },
     {
@@ -108,7 +108,7 @@
       "url": "",
       "repo": "",
       "group": "new",
-      "imageSrc": "",
+      "imageSrc": "/projects/agentic-service-studio.jpg",
       "id": "5"
     },
     {
@@ -138,7 +138,7 @@
       "url": "",
       "repo": "",
       "group": "new",
-      "imageSrc": "",
+      "imageSrc": "/projects/swimly.jpg",
       "id": "7"
     },
     {
@@ -152,7 +152,7 @@
       "url": "",
       "repo": "",
       "group": "new",
-      "imageSrc": "",
+      "imageSrc": "/projects/task-tui.jpg",
       "id": "8"
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://github.com/abdur4430/nexus",
       "repo": "",
       "group": "new",
-      "imageSrc": ""
+      "imageSrc": "/projects/nexus.jpg"
     },
     {
       "id": "10",
@@ -183,7 +183,7 @@
       "url": "https://github.com/abdur4430/kitaab",
       "repo": "",
       "group": "new",
-      "imageSrc": ""
+      "imageSrc": "/projects/kitaab.jpg"
     },
     {
       "id": "11",
@@ -198,7 +198,7 @@
       "url": "https://github.com/abdur4430/cosmos-os",
       "repo": "",
       "group": "new",
-      "imageSrc": ""
+      "imageSrc": "/projects/cosmosos.jpg"
     },
     {
       "id": "12",
@@ -213,7 +213,7 @@
       "url": "https://github.com/abdur4430/dispatch-pro",
       "repo": "",
       "group": "new",
-      "imageSrc": ""
+      "imageSrc": "/projects/dispatchpro.jpg"
     },
     {
       "id": "13",
@@ -228,7 +228,7 @@
       "url": "https://github.com/abdur4430/asmnexus",
       "repo": "",
       "group": "new",
-      "imageSrc": ""
+      "imageSrc": "/projects/asmnexus.jpg"
     },
     {
       "id": "14",
@@ -243,7 +243,7 @@
       "url": "https://pak-disaster-alert.vercel.app",
       "repo": "https://github.com/abdur4430/pak-disaster-alert",
       "group": "new",
-      "imageSrc": ""
+      "imageSrc": "/projects/pakdisaster-alert.jpg"
     },
     {
       "id": "15",
@@ -256,7 +256,7 @@
       "url": "https://abdurrehmanstore.vercel.app/",
       "repo": "",
       "group": "earlier",
-      "imageSrc": ""
+      "imageSrc": "/projects/hikstore.jpg"
     },
     {
       "id": "16",
@@ -269,7 +269,7 @@
       "url": "https://carselli.netlify.app/",
       "repo": "",
       "group": "earlier",
-      "imageSrc": ""
+      "imageSrc": "/projects/tayo.jpg"
     },
     {
       "id": "17",
@@ -282,7 +282,7 @@
       "url": "https://todoabdurrehman.netlify.app/",
       "repo": "",
       "group": "earlier",
-      "imageSrc": ""
+      "imageSrc": "/projects/todo.jpg"
     },
     {
       "id": "18",
@@ -295,7 +295,7 @@
       "url": "https://uberclone22.netlify.app/",
       "repo": "",
       "group": "earlier",
-      "imageSrc": ""
+      "imageSrc": "/projects/ride.jpg"
     }
   ],
   "services": [
@@ -318,63 +318,148 @@
       "id": "4",
       "title": "Software Quality Assurance and Testing",
       "description": "I ensure the reliability, performance, and functionality of digital products through structured software quality assurance and testing practices. My work involves writing and executing test cases, identifying bugs, and validating user flows across web and mobile platforms. I use tools like Postman, Zest, and browser-based testing frameworks to conduct manual and exploratory testing, with a focus on usability and consistency. By collaborating closely with developers and product teams, I help catch issues early, improve user experience, and maintain a high standard of product quality throughout the development cycle."
+    },
+    {
+      "id": "5",
+      "title": "Automation and Workflows",
+      "description": "I build automations with n8n, Zapier, and GoHighLevel that handle repeated daily work, such as lead capture, alerts, and follow-ups."
+    },
+    {
+      "id": "6",
+      "title": "Technical Operations",
+      "description": "I keep daily operations running smoothly by setting up systems, tracking tasks, and coordinating priorities between teams in ClickUp and Slack."
+    },
+    {
+      "id": "7",
+      "title": "AI Integration",
+      "description": "I add AI to everyday work, including guest communication, meeting recaps, task tracking, and reporting."
+    },
+    {
+      "id": "8",
+      "title": "CRM and Lead Management",
+      "description": "I set up and connect CRM tools such as HubSpot, Salesforce, and GoHighLevel so leads and client data stay organized."
+    },
+    {
+      "id": "9",
+      "title": "Data, Dashboards, and Reporting",
+      "description": "I analyze data and build dashboards and projections that help teams follow performance and revenue and make decisions."
     }
   ],
   "aboutpara": "I am a motivated and adaptable individual with a passion for building digital experiences that combine creativity, strategy, and technology. With hands-on experience across web development, content writing, UI and UX design, quality assurance, and data analysis, I bring a well-rounded skill set to every project I work on. I enjoy solving problems, learning new tools, and collaborating with diverse teams to create meaningful results. Whether it's crafting clean user interfaces, writing clear content, or optimizing digital workflows, I focus on delivering work that is thoughtful, functional, and user centered.",
   "resume": {
-    "tagline": " I'm a Developer, product designer and Marketer.",
-    "description": "I have developed and deployed full-stack web applications using the MERN stack, gaining practical experience in modern web development. I worked with CRM tools and QA platforms like Postman to streamline workflows and ensure product quality. I also explored computer vision and automation using Python, applying technical solutions to real-world problems.",
+    "tagline": "Software Engineer",
+    "description": "Software development professional with a strong foundation in full-stack technologies, automation, and CRM integration. Skilled in building scalable workflows, streamlining processes, and deploying efficient system architectures. Experienced in data-driven digital marketing and SEO-focused content. Committed to continuous learning and delivering impactful, end-to-end solutions in dynamic environments.",
     "experiences": [
       {
         "id": "1",
-        "dates": "June 2022 - August 2022",
-        "type": "Remote/Amsterdam",
-        "position": "Content Writer and Strategist",
-        "bullets": "Created engaging brand-aligned content for web social media and marketing campaigns, Contributed to content strategy by planning messaging defining tone and collaborating across teams to ensure consistency and impact"
+        "dates": "2025 – Present",
+        "type": "Minty Living | Atlanta, GA (Remote)",
+        "position": "Technical Operations & Automation",
+        "bullets": [
+          "Built workflows and automations for daily operations, including pet stay handling, Zillow lead capture into GoHighLevel, and operational alerts.",
+          "Integrated AI into day-to-day operations for guest communication, meeting recaps, task tracking, and reporting.",
+          "Performed data analysis for properties and built income projections to support owner acquisition and investment decisions.",
+          "Built dashboards for property performance, revenue, and operations reporting, and coordinated priorities between the CEO and operations teams in ClickUp and Slack."
+        ]
       },
       {
-        "id": "d495c23b-4f65-479a-9b8a-cfbc1c089725",
-        "dates": "June 2023 - August 2023",
-        "type": "Internship",
-        "position": "HR and Management Trainee",
-        "bullets": "Supported HR operations including recruitment coordination employee onboarding and documentation using CRM and productivity tools, Assisted management with task scheduling  internal reporting and cross-team communication to streamline daily operations"
+        "id": "2",
+        "dates": "2025 – 2026",
+        "type": "Unite For Rights",
+        "position": "Web Developer",
+        "bullets": [
+          "Remodeled and migrated the organization's website from an older framework to a modern one, transferring existing pages, content, and data with minimal downtime.",
+          "Redesigned the site with responsive layouts, improved performance, and maintained it with bug fixes and content updates to support its human rights advocacy and outreach."
+        ]
       },
       {
-        "id": "d495c23b-4f65-479a-9b8a-cfbc1c089725",
-        "dates": "June 2024 - August 2024",
-        "type": "Internship",
-        "position": "IT and Data Analyst",
-        "bullets": "Assisted in maintaining IT systems troubleshooting technical issues and generating performance reports for cross-functional teams , Collected cleaned and analyzed data to support decision making and improve operational efficiency using tools like Excel and Python"
+        "id": "3",
+        "dates": "2024",
+        "type": "Imaarat GOC",
+        "position": "Data Analyst",
+        "bullets": [
+          "Optimized system setup, user account management, network troubleshooting, and software support to ensure smooth IT operations across departments.",
+          "Helped organize data for platforms like PropSure and LIMS, and supported cloud-based tools to improve internal communication and workflow."
+        ]
       },
       {
-        "id": "d495c23b-4f65-479a-9b8a-cfbc1c089725",
-        "dates": "March 2023 - September 2023",
-        "type": "Remote ",
-        "position": "Customer Relationship Executive",
-        "bullets": "Handled inquiries resolved issues and coordinated with internal teams to ensure smooth service delivery , Managed client communications and maintained positive relationships to support customer satisfaction and retention"
+        "id": "4",
+        "dates": "2024",
+        "type": "ZEP | Finland",
+        "position": "Junior Web Developer",
+        "bullets": [
+          "Assisted in developing responsive web interfaces using React.js and Tailwind CSS, supporting UI implementation, bug fixes, and API integration as part of the front-end team."
+        ]
+      },
+      {
+        "id": "5",
+        "dates": "2023",
+        "type": "Graana.co",
+        "position": "HR/Marketing",
+        "bullets": [
+          "Supported sales and business development by managing client data and preparing proposals.",
+          "Assisted in organizing events and webinars, handling logistics and contributing to outreach efforts."
+        ]
+      },
+      {
+        "id": "6",
+        "dates": "2022",
+        "type": "BlueBird Co",
+        "position": "Content Strategist",
+        "bullets": [
+          "Wrote engaging content for lifestyle brands, including blog posts and social media copy, to support digital marketing campaigns and brand storytelling."
+        ]
       }
     ],
     "education": {
-      "universityName": "University of Engineering and Technology Taxila",
-      "universityDate": "2021-2025",
-      "universityPara": "During my time at university, I developed a strong foundation in both software development and applied technology. I gained hands-on experience in web development using the MERN stack (MongoDB, Express.js, React, and Node.js), allowing me to build dynamic and responsive web applications. I also became familiar with CRM software for business process tracking and customer management. My coursework and projects included exposure to quality assurance tools like Postman and Zest for API testing and process validation. Additionally, I explored computer vision and automation using Python, which helped me understand how to build intelligent systems. These experiences have equipped me with a versatile technical skill set and a problem-solving mindset that I continue to build on."
+      "universityName": "University of Engineering and Technology (UETT)",
+      "universityDate": "2021 – 2025",
+      "universityPara": "Bachelors in Computer Science"
     },
     "languages": [
-      "Javascript",
-      "HTML5",
-      "CSS",
-      "Python",
-      "Tailwind"
+      "JavaScript",
+      "Python"
     ],
     "frameworks": [
-      "React",
-      "Typescript",
-      "NodeJs"
+      "Node JS",
+      "React JS",
+      "OpenCV",
+      "Spark",
+      "Pandas",
+      "REST",
+      "LLMs"
     ],
     "others": [
-      "Figma",
-      "Canva",
-      "Hubspot"
+      "Jira",
+      "HubSpot",
+      "Salesforce",
+      "Apollo",
+      "Zapier",
+      "n8n",
+      "GoHighLevel",
+      "ClickUp"
+    ],
+    "certificates": [
+      "API Integration by IBM",
+      "Program Communications Planning",
+      "UI/UX completion by Coursera",
+      "Google Project Management Certifications",
+      "Python for Data Science",
+      "Excel for Business",
+      "Project Management by Google",
+      "Python in GEN-AI, ATOMCAMP",
+      "Data Analytics, Coursera"
+    ],
+    "projects": [
+      "FYP: All-in-one POS management and sales dashboard",
+      "Face recognition software in computer vision and Python for security systems automation",
+      "Automated home security system (research and diagrams)",
+      "Geolocation-based mobility",
+      "B2C ecommerce store",
+      "End-to-end automotive dealership",
+      "Immunization alert platform",
+      "Workforce insights dashboard",
+      "Generative AI assistant"
     ]
   }
 }

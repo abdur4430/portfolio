@@ -152,5 +152,24 @@ body { background: var(--bg); color: var(--fg); font-family: "Inter", system-ui,
   .split { grid-template-columns: minmax(0, 1fr); gap: 40px; margin-top: 48px; }
   .split aside { position: static; }
 }
-@media (max-width: 600px) { .page article.row { flex-direction: column; gap: 8px; } .links { flex-direction: row; } }
+@media (max-width: 600px) { .page article.row:not(.stack) { flex-direction: column; gap: 8px; } .links { flex-direction: row; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+.page .row ul, .page ul.row { list-style: disc; padding-left: 18px; line-height: 1.6; color: var(--dim); }
+.page .row li, .page ul.row li { margin: 6px 0; max-width: 620px; }
+.resume-list { margin-top: 72px; }
+.shot { overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); animation: fade .7s; }
+.shot i { display: block; height: 26px; border-bottom: 1px solid var(--line); background: radial-gradient(circle at 16px 13px, var(--dim) 3.5px, transparent 4px), radial-gradient(circle at 30px 13px, var(--dim) 3.5px, transparent 4px), radial-gradient(circle at 44px 13px, var(--dim) 3.5px, transparent 4px); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.work-section .row { flex-wrap: wrap; padding: 36px 0; }
+.work-section .shot { flex: 0 0 100%; }
+.work-section .row > div:not(.shot):not(.links) { flex: 1; min-width: 0; }
+.panel strong { font-size: clamp(32px, 3.4vw, 52px); }
+
+.sketch { --bg: #ffffff; --fg: #1c1c1c; --dim: #5d5d5d; --line: #1c1c1c; }
+.sketch body { font-family: "Kalam", cursive; background-image: radial-gradient(#d9dce6 1px, transparent 1px); background-size: 24px 24px; }
+.sketch .shot, .sketch .pill, .sketch .panel { border: 2px solid var(--line); border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; }
+.sketch .shot { border-radius: 14px 22px 12px 26px; transform: rotate(-.4deg); }
+.sketch .panel { background: #fff; color: var(--fg); border-radius: 18px 28px 16px 32px; }
+.sketch .page h1, .sketch .page h2, .sketch .hero h1, .sketch .panel strong { letter-spacing: -.01em; line-height: 1.15; }
+.sketch .row { border-top-style: dashed; border-color: #a9a9a9; }

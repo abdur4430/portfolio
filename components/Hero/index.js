@@ -20,6 +20,12 @@ export default function Hero() {
     <div className="hero-side">
       <a className="panel" href={p.url || "/work"} {...(p.url && { target: "_blank", rel: "noreferrer" })}>
         <span className="mono">{p.year} / Recent work</span>
+        {p.imageSrc && (
+          <div className="shot" key={p.imageSrc}>
+            <i aria-hidden="true" />
+            <img src={p.imageSrc} alt="" width="1440" height="900" />
+          </div>
+        )}
         <strong key={p.id}>{p.title}</strong>
         <span className="panel-text">{p.description}</span>
         <span className="mono">{p.tags.join(" · ")} ↗</span>

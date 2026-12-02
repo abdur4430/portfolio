@@ -32,10 +32,14 @@ export default function Resume() {
           <div>
             <h2>Experience</h2>
             {resume.experiences.map((e) => (
-              <article key={e.position} className="row stack">
+              <article key={e.id} className="row stack">
                 <p className="label">{e.dates} · {e.type}</p>
                 <h3>{e.position}</h3>
-                <p>{e.bullets}</p>
+                <ul>
+                  {[].concat(e.bullets).map((b) => (
+                    <li key={b}>{b}</li>
+                  ))}
+                </ul>
               </article>
             ))}
             <h2>Education</h2>
@@ -44,6 +48,19 @@ export default function Resume() {
               <h3>{resume.education.universityName}</h3>
               <p>{resume.education.universityPara}</p>
             </article>
+            {[
+              ["Projects", resume.projects],
+              ["Certificates", resume.certificates],
+            ].map(([label, list]) => (
+              <section key={label} className="resume-list">
+                <h2>{label}</h2>
+                <ul className="row stack">
+                  {(list || []).map((x) => (
+                    <li key={x}>{x}</li>
+                  ))}
+                </ul>
+              </section>
+            ))}
           </div>
         </div>
       </div>

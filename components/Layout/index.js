@@ -37,7 +37,8 @@ export default function Layout({ title, home, children }) {
     };
   }, [events]);
 
-  const dark = mounted && theme === "dark";
+  const order = ["light", "sketch", "dark"];
+  const next = order[(order.indexOf(mounted ? theme : "light") + 1) % 3];
   return (
     <div className="site">
       <Head>
@@ -73,10 +74,10 @@ export default function Layout({ title, home, children }) {
         <button
           type="button"
           className="theme-btn"
-          onClick={() => setTheme(dark ? "light" : "dark")}
+          onClick={() => setTheme(next)}
         >
-          <span aria-hidden="true">{dark ? "☀" : "☾"}</span>
-          {dark ? "Light mode" : "Dark mode"}
+          <span aria-hidden="true">{{ light: "☀", sketch: "✎", dark: "☾" }[next]}</span>
+          {{ light: "Light mode", sketch: "Sketchbook", dark: "Dark mode" }[next]}
         </button>
       )}
     </div>

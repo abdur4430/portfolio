@@ -40,6 +40,12 @@ export default function Work() {
                 <h2>{s.label}</h2>
                 {s.items.map((p) => (
                   <article key={p.id} className="row">
+                    {p.imageSrc && (
+                      <div className="shot">
+                        <i aria-hidden="true" />
+                        <img src={p.imageSrc} alt={`${p.title} screenshot`} width="1440" height="900" loading="lazy" />
+                      </div>
+                    )}
                     <div>
                       <h3>
                         {p.url ? <a href={p.url} target="_blank" rel="noreferrer">{p.title}</a> : p.title}

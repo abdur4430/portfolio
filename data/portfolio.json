@@ -37,6 +37,36 @@
   ],
   "projects": [
     {
+      "title": "Baitline",
+      "description": "An open-source phishing checker. It explains the warning signs in an email, and an AI model on your own computer can give a second opinion.",
+      "year": "2026",
+      "tags": [
+        "Cybersecurity",
+        "AI",
+        "Ollama"
+      ],
+      "url": "https://abdur4430.github.io/baitline/",
+      "repo": "https://github.com/abdur4430/baitline",
+      "group": "new",
+      "imageSrc": "/projects/baitline.jpg",
+      "id": "19"
+    },
+    {
+      "title": "Latchkey",
+      "description": "An open-source security scanner. It finds leaked keys, risky code and unsafe settings, with an optional local AI review.",
+      "year": "2026",
+      "tags": [
+        "Cybersecurity",
+        "Node.js",
+        "SARIF"
+      ],
+      "url": "https://abdur4430.github.io/latchkey/",
+      "repo": "https://github.com/abdur4430/latchkey",
+      "group": "new",
+      "imageSrc": "/projects/latchkey.jpg",
+      "id": "20"
+    },
+    {
       "title": "Inkling Studio",
       "description": "A sketchbook-style app for chatting with three hand-drawn AI companions by text or voice. It can use AI models that run on your own computer.",
       "year": "2026",
@@ -60,7 +90,7 @@
         "JavaScript",
         "Ollama"
       ],
-      "url": "",
+      "url": "https://quill-harbor.vercel.app",
       "repo": "",
       "group": "new",
       "imageSrc": "/projects/quill-harbor.jpg",
@@ -468,6 +498,8 @@
       "Agentic Service Studio: multi-agent RAG with cited research and human approval",
       "AsmNexus: assembly tool that uses OpenAI, Anthropic, Gemini, and Ollama",
       "Pointwell: screen guide that combines Apple Vision text recognition with local AI",
+      "Baitline: open-source phishing checker with a local AI review",
+      "Latchkey: open-source scanner for leaked keys and risky code",
       "Quill Harbor: agreement signing with local AI contract review",
       "Inkling Studio: AI chat by text or voice with a choice of providers",
       "AquaPure Analytics: water-quality analysis with Monte Carlo uncertainty",

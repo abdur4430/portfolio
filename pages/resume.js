@@ -18,7 +18,8 @@ export default function Resume() {
           <aside>
             {[
               ["Languages", resume.languages],
-              ["Frameworks", resume.frameworks],
+              ["Frameworks and data", resume.frameworks],
+              ["AI", resume.ai],
               ["Tools", resume.others],
             ].map(([label, list]) => (
               <div key={label} className="skill">

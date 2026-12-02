@@ -322,7 +322,7 @@
     {
       "id": "5",
       "title": "Automation and Workflows",
-      "description": "I build automations with n8n, Zapier, and GoHighLevel that handle repeated daily work, such as lead capture, alerts, and follow-ups."
+      "description": "I build automations with n8n, Zapier, and GoHighLevel that handle repeated daily work, such as lead capture and operational alerts. I connect tools through REST APIs and build human approval steps into AI workflows."
     },
     {
       "id": "6",
@@ -331,8 +331,8 @@
     },
     {
       "id": "7",
-      "title": "AI Integration",
-      "description": "I add AI to everyday work, including guest communication, meeting recaps, task tracking, and reporting."
+      "title": "AI Integration and Agents",
+      "description": "I build AI into apps and everyday work. My projects include streaming chat, multi-agent research, RAG (AI answers based on source documents), and support for OpenAI, Anthropic, Gemini, and local Ollama models. At work I use AI for guest communication, meeting recaps, task tracking, and reporting."
     },
     {
       "id": "8",
@@ -343,6 +343,11 @@
       "id": "9",
       "title": "Data, Dashboards, and Reporting",
       "description": "I analyze data and build dashboards and projections that help teams follow performance and revenue and make decisions."
+    },
+    {
+      "id": "10",
+      "title": "Technical Development",
+      "description": "I build web, desktop, and terminal apps with TypeScript, Next.js, Python, FastAPI, Rust, and Swift. This includes APIs, databases with Prisma and SQLite, GraphQL, text recognition, and automated tests."
     }
   ],
   "aboutpara": "I am a motivated and adaptable individual with a passion for building digital experiences that combine creativity, strategy, and technology. With hands-on experience across web development, content writing, UI and UX design, quality assurance, and data analysis, I bring a well-rounded skill set to every project I work on. I enjoy solving problems, learning new tools, and collaborating with diverse teams to create meaningful results. Whether it's crafting clean user interfaces, writing clear content, or optimizing digital workflows, I focus on delivering work that is thoughtful, functional, and user centered.",
@@ -418,16 +423,24 @@
     },
     "languages": [
       "JavaScript",
-      "Python"
+      "TypeScript",
+      "Python",
+      "Rust",
+      "Swift",
+      "R"
     ],
     "frameworks": [
-      "Node JS",
       "React JS",
+      "Next.js",
+      "Node JS",
+      "FastAPI",
+      "REST",
+      "GraphQL",
+      "Prisma",
+      "SQLite",
       "OpenCV",
       "Spark",
-      "Pandas",
-      "REST",
-      "LLMs"
+      "Pandas"
     ],
     "others": [
       "Jira",
@@ -451,6 +464,13 @@
       "Data Analytics, Coursera"
     ],
     "projects": [
+      "Nexus: Rust AI workspace with streaming chat, three parallel research agents, and codebase Q&A",
+      "Agentic Service Studio: multi-agent RAG with cited research and human approval",
+      "AsmNexus: assembly tool that uses OpenAI, Anthropic, Gemini, and Ollama",
+      "Pointwell: screen guide that combines Apple Vision text recognition with local AI",
+      "Quill Harbor: agreement signing with local AI contract review",
+      "Inkling Studio: AI chat by text or voice with a choice of providers",
+      "AquaPure Analytics: water-quality analysis with Monte Carlo uncertainty",
       "FYP: All-in-one POS management and sales dashboard",
       "Face recognition software in computer vision and Python for security systems automation",
       "Automated home security system (research and diagrams)",
@@ -460,6 +480,16 @@
       "Immunization alert platform",
       "Workforce insights dashboard",
       "Generative AI assistant"
+    ],
+    "ai": [
+      "LLM integration",
+      "Multi-agent systems",
+      "RAG",
+      "Streaming APIs",
+      "OpenAI",
+      "Anthropic",
+      "Gemini",
+      "Ollama"
     ]
   }
 }

@@ -35,9 +35,9 @@ const PERSON = {
   alumniOf: { "@type": "CollegeOrUniversity", name: data.resume.education.universityName },
 };
 
-export default function Layout({ title, home, description, schema, children }) {
-  const { pathname, events } = useRouter();
-  const url = `${SITE}${pathname === "/" ? "" : pathname}`;
+export default function Layout({ title, home, description, schema, image, children }) {
+  const { pathname, asPath, events } = useRouter();
+  const url = `${SITE}${pathname === "/" ? "" : asPath.split(/[?#]/)[0]}`;
   const fullTitle = title ? `${title} | ${NAME}` : `${NAME} | ${data.resume.tagline}, AI and Automation`;
   const summary =
     description ||
@@ -84,9 +84,7 @@ export default function Layout({ title, home, description, schema, children }) {
         <meta property="og:title" content={fullTitle} />
         <meta property="og:description" content={summary} />
         <meta property="og:url" content={url} />
-        <meta property="og:image" content={`${SITE}/og.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
+        <meta property="og:image" content={`${SITE}${image || "/og.png"}`} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@abdus4430" />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary for AI assistants" />

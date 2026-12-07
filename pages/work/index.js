@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
-import Layout, { Eyebrow } from "../components/Layout";
-import data from "../data/portfolio.json";
+import Layout, { Eyebrow } from "../../components/Layout";
+import Link from "next/link";
+import { projects, SITE } from "../../lib/projects";
 
 const SECTIONS = [
-  { id: "new", label: "Recent projects", items: data.projects.filter((p) => p.group === "new") },
-  { id: "earlier", label: "Earlier work", items: data.projects.filter((p) => p.group !== "new") },
+  { id: "new", label: "Recent projects", items: projects.filter((p) => p.group === "new") },
+  { id: "earlier", label: "Earlier work", items: projects.filter((p) => p.group !== "new") },
 ];
 
 export default function Work() {
@@ -26,19 +27,11 @@ export default function Work() {
         {
           "@type": "ItemList",
           name: "Projects",
-          itemListElement: data.projects.map((p, n) => ({
+          itemListElement: projects.map((p, n) => ({
             "@type": "ListItem",
             position: n + 1,
-            item: {
-              "@type": "CreativeWork",
-              name: p.title,
-              description: p.description,
-              dateCreated: p.year,
-              keywords: p.tags.join(", "),
-              author: { "@id": "https://abdurrehman2.netlify.app/#person" },
-              ...((p.url || p.repo) && { url: p.url || p.repo }),
-              ...(p.repo && { codeRepository: p.repo }),
-            },
+            name: p.title,
+            url: `${SITE}/work/${p.slug}`,
           })),
         },
       ]}
@@ -71,12 +64,17 @@ export default function Work() {
                     )}
                     <div>
                       <h3>
-                        {p.url ? <a href={p.url} target="_blank" rel="noreferrer">{p.title}</a> : p.title}
+                        <Link href={`/work/${p.slug}`}><a>{p.title}</a></Link>
                       </h3>
                       <p>{p.description}</p>
-                      {p.tags && <p className="label">{p.tags.join(" · ")}</p>}
+                      {p.kind && <p className="kind">{p.kind}</p>}
+                      <p className="label">{p.tags.join(" · ")}</p>
+                      <ul className="keywords" aria-label={`${p.title} topics`}>
+                        {p.keywords.map((k) => <li key={k}>{k}</li>)}
+                      </ul>
                     </div>
                     <div className="links">
+                      <Link href={`/work/${p.slug}`}><a>[Details] →</a></Link>
                       {p.url && (
                         <a href={p.url} target="_blank" rel="noreferrer">
                           [{p.url.includes("github.com") ? "Code" : "Live site"}] ↗

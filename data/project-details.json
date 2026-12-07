@@ -1,0 +1,295 @@
+{
+  "19": {
+    "kind": "Open-source phishing email checker with AI",
+    "keywords": [
+      "phishing detection",
+      "email security",
+      "AI for cybersecurity",
+      "local LLM",
+      "Ollama",
+      "SPF DKIM DMARC",
+      "lookalike domains",
+      "privacy-first",
+      "open source"
+    ],
+    "how": [
+      "Reads a pasted email or a saved .eml file, including its headers, attachments and links, without opening any link.",
+      "Fixed checks flag failed sender checks (SPF, DKIM, DMARC), lookalike brand domains, links that show one address but open another, risky attachments and pressure tactics.",
+      "An optional AI model running on the user's own computer through Ollama judges what the sender is asking for. It can raise a warning but never lower one.",
+      "The email is treated as hostile input: the AI has no tools, must answer in a fixed format and is told never to follow instructions in the email."
+    ],
+    "faq": [
+      [
+        "Does Baitline send my emails anywhere?",
+        "No. The checks run in the browser, and the optional AI model runs on your own computer. Links in the email are never opened."
+      ],
+      [
+        "How accurate is Baitline's AI?",
+        "On a small set of 20 invented text-only emails, the fixed checks plus the qwen2.5:7b model flagged 9 of 10 scams and 1 of 10 normal emails. The set is small, so it does not predict results on real mail."
+      ],
+      [
+        "Can attackers trick the AI?",
+        "Baitline is built to resist this: the AI cannot lower a warning from the fixed checks, has no tools, and must reply in a fixed format. One test email tries to give the AI orders."
+      ]
+    ]
+  },
+  "20": {
+    "kind": "Open-source secret scanner and code security tool",
+    "keywords": [
+      "secret scanning",
+      "leaked API keys",
+      "static analysis",
+      "SAST",
+      "DevSecOps",
+      "GitHub Actions security",
+      "SARIF",
+      "pre-commit scanning",
+      "AI code review",
+      "open source"
+    ],
+    "how": [
+      "30 checks: 12 for leaked keys and passwords, 13 for risky JavaScript and Python code such as SQL built from variables or turned-off certificate checks, and 5 for Docker and GitHub Actions settings.",
+      "Runs as a command-line tool, a GitHub Action, or in the browser, where files never leave the tab.",
+      "Writes text, JSON or SARIF reports, so results can appear in GitHub code scanning.",
+      "Optional AI review through Ollama on the user's computer. Secrets are masked first, and the AI can add a note but never hide a finding."
+    ],
+    "faq": [
+      [
+        "What does Latchkey find?",
+        "Leaked API keys, tokens, private keys and database passwords; risky code such as eval, shell commands and SQL built from variables; and unsafe Docker and GitHub Actions settings."
+      ],
+      [
+        "Can I use Latchkey before every commit?",
+        "Yes. Run it with --staged to check only what you are about to commit. It exits with code 1 when it finds something at or above the level you choose."
+      ],
+      [
+        "Does Latchkey need any packages?",
+        "No. It uses only Node.js 20 or newer, and the same code runs in the browser."
+      ]
+    ]
+  },
+  "1": {
+    "kind": "AI companion chat app with voice",
+    "keywords": [
+      "AI companions",
+      "voice chat",
+      "local AI models",
+      "Rust",
+      "Android app",
+      "character chat"
+    ],
+    "how": [
+      "Three hand-drawn companions, each with its own personality, that you can talk to by text or voice.",
+      "Can run on AI models on your own computer, so conversations can stay private.",
+      "Built with Rust and JavaScript, with an Android version."
+    ]
+  },
+  "2": {
+    "kind": "Agreement signing app with AI contract review",
+    "keywords": [
+      "e-signature",
+      "contract review AI",
+      "agreement signing",
+      "PDF signing",
+      "local LLM",
+      "Ollama",
+      "Mac app",
+      "web app"
+    ],
+    "how": [
+      "Prepare an agreement, fill in its details and collect signatures, with a library and activity history.",
+      "Imports and exports PDF files in the browser.",
+      "Optional AI contract review uses a model on your own computer through Ollama, so contracts are not uploaded to an AI service.",
+      "Available as a Mac app and a web app."
+    ]
+  },
+  "3": {
+    "kind": "Private screenshot question-answering helper for Mac",
+    "keywords": [
+      "visual AI assistant",
+      "screenshot question answering",
+      "on-device AI",
+      "Ollama",
+      "macOS app",
+      "privacy"
+    ],
+    "how": [
+      "Ask a question about what is on your screen, and Pointwell answers and points to the right spot.",
+      "Runs entirely on your own computer, so screenshots are not uploaded."
+    ]
+  },
+  "5": {
+    "kind": "Multi-agent AI system for drafting proposals",
+    "keywords": [
+      "AI agents",
+      "multi-agent system",
+      "RAG",
+      "human in the loop",
+      "proposal automation",
+      "Python"
+    ],
+    "how": [
+      "Several AI agents split the work: researching sources, then drafting a service proposal.",
+      "Answers are grounded in source documents (RAG), and a person approves every draft before it is used."
+    ]
+  },
+  "9": {
+    "kind": "AI workspace for the terminal",
+    "keywords": [
+      "terminal AI assistant",
+      "TUI",
+      "Rust",
+      "Ratatui",
+      "multi-agent research",
+      "knowledge base",
+      "codebase Q&A",
+      "Anthropic API"
+    ],
+    "how": [
+      "Four modes: chat, research with three AI agents, a saved knowledge base, and questions about a codebase.",
+      "Built in Rust with Ratatui and runs entirely in the terminal."
+    ]
+  },
+  "13": {
+    "kind": "AI tutor for assembly language",
+    "keywords": [
+      "assembly language",
+      "AI tutor",
+      "code translation",
+      "OpenAI",
+      "Anthropic",
+      "computer architecture education"
+    ],
+    "how": [
+      "Explains, translates and teaches assembly language for many processor types.",
+      "Can use several AI models, from OpenAI and Anthropic."
+    ]
+  },
+  "14": {
+    "kind": "Live disaster alert map for Pakistan",
+    "keywords": [
+      "disaster alerts",
+      "flood map",
+      "earthquake tracker",
+      "weather alerts",
+      "Pakistan",
+      "Leaflet map",
+      "Next.js dashboard"
+    ],
+    "how": [
+      "Shows floods, earthquakes and weather alerts for Pakistan on a live map and dashboard.",
+      "Built with Next.js, TypeScript and Leaflet."
+    ]
+  },
+  "4": {
+    "kind": "Water quality analysis tool with uncertainty scores",
+    "keywords": [
+      "water quality index",
+      "data analysis",
+      "uncertainty",
+      "Python",
+      "R",
+      "React dashboard"
+    ]
+  },
+  "6": {
+    "kind": "Mobile travel guide to World Heritage sites",
+    "keywords": [
+      "travel app",
+      "World Heritage sites",
+      "trip planner",
+      "maps",
+      "Expo",
+      "React Native",
+      "TypeScript"
+    ]
+  },
+  "7": {
+    "kind": "Hourly booking marketplace for pools, courts and studios",
+    "keywords": [
+      "booking marketplace",
+      "Next.js",
+      "Supabase",
+      "Stripe payments",
+      "two-sided marketplace"
+    ]
+  },
+  "8": {
+    "kind": "Keyboard-driven task manager for the terminal",
+    "keywords": [
+      "terminal app",
+      "TUI",
+      "Rust",
+      "Ratatui",
+      "task manager",
+      "end-to-end tests"
+    ]
+  },
+  "10": {
+    "kind": "Publishing platform for books and stories",
+    "keywords": [
+      "publishing platform",
+      "rich text editor",
+      "Next.js",
+      "TypeScript",
+      "Prisma",
+      "reading app"
+    ]
+  },
+  "11": {
+    "kind": "Interactive 3D star map and solar system",
+    "keywords": [
+      "3D star map",
+      "solar system",
+      "React Three Fiber",
+      "WebGL",
+      "FastAPI",
+      "space missions"
+    ]
+  },
+  "12": {
+    "kind": "Truck dispatching and fleet management platform",
+    "keywords": [
+      "fleet management",
+      "truck dispatch",
+      "logistics software",
+      "GraphQL",
+      "Prisma",
+      "Next.js",
+      "route map"
+    ]
+  },
+  "15": {
+    "kind": "Online store for hiking gear",
+    "keywords": [
+      "ecommerce",
+      "online store",
+      "JavaScript"
+    ]
+  },
+  "16": {
+    "kind": "Marketplace for buying and selling cars",
+    "keywords": [
+      "car marketplace",
+      "classifieds",
+      "JavaScript"
+    ]
+  },
+  "17": {
+    "kind": "Minimal notes and to-do app",
+    "keywords": [
+      "to-do app",
+      "notes app",
+      "JavaScript"
+    ]
+  },
+  "18": {
+    "kind": "Ride-hailing app inspired by Uber",
+    "keywords": [
+      "ride-hailing",
+      "Uber clone",
+      "maps",
+      "JavaScript"
+    ]
+  }
+}

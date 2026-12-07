@@ -9,6 +9,8 @@ const pages = [
   ["/", "Home"], ["/about", "About"], ["/work", "Work"],
   ...(d.showResume ? [["/resume", "Resume"]] : []), ["/contact", "Contact"],
 ];
+const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+pages.push(...d.projects.map((p) => [`/work/${slug(p.title)}`, p.title]));
 const today = new Date().toISOString().slice(0, 10);
 const list = (a) => (Array.isArray(a) ? a.map((x) => (typeof x === "string" ? x : x.name ?? x.title)).filter(Boolean).join(", ") : "");
 const write = (name, text) => writeFileSync(new URL(`../public/${name}`, import.meta.url), text);
@@ -29,7 +31,7 @@ Sitemap: ${SITE}/sitemap.xml
 `);
 
 const projects = d.projects.map((p) =>
-  `- [${p.title}](${p.url || p.repo || `${SITE}/work`}): ${p.description}${p.repo && p.url ? ` Code: ${p.repo}` : ""}`);
+  `- [${p.title}](${SITE}/work/${slug(p.title)}): ${p.description}${p.url && !p.url.includes("github.com") ? ` Site: ${p.url}` : ""}${p.repo || p.url.includes("github.com") ? ` Code: ${p.repo || p.url}` : ""}`);
 const contact = d.socials.map((s) => `- ${s.title}: ${s.link.replace(/^mailto:/, "")}`);
 
 write("llms.txt", `# ${d.name.trim()}
@@ -38,7 +40,7 @@ write("llms.txt", `# ${d.name.trim()}
 
 ## Pages
 
-${pages.map(([p, t]) => `- [${t}](${SITE}${p})`).join("\n")}
+${pages.filter(([p]) => !p.startsWith("/work/")).map(([p, t]) => `- [${t}](${SITE}${p})`).join("\n")}
 - [Full profile in plain text](${SITE}/llms-full.txt): experience, skills and every project
 
 ## Recent projects

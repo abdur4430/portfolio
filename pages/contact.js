@@ -6,7 +6,7 @@ export default function Contact() {
     (a, b) => b.link.startsWith("mailto:") - a.link.startsWith("mailto:")
   );
   return (
-    <Layout title="Contact">
+    <Layout title="Contact" description="Contact Muhammad Abdur Rehman by email, LinkedIn or GitHub about software, automation and AI projects.">
       <div className="page">
         <Eyebrow>04 — Contact</Eyebrow>
         <h1>Get in touch.</h1>

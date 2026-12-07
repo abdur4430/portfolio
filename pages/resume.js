@@ -9,7 +9,7 @@ export async function getStaticProps() {
 
 export default function Resume() {
   return (
-    <Layout title="Resume">
+    <Layout title="Resume" description="Resume of Muhammad Abdur Rehman: experience in technical operations, automation and web development, plus skills in TypeScript, Python, React and AI.">
       <div className="page">
         <Eyebrow>03 — Resume</Eyebrow>
         <h1>Resume.</h1>

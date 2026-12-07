@@ -19,7 +19,30 @@ export default function Work() {
   }, []);
 
   return (
-    <Layout title="Work">
+    <Layout
+      title="Work"
+      description="Projects by Muhammad Abdur Rehman, including AI apps, open-source security tools, automation and full-stack web apps."
+      schema={[
+        {
+          "@type": "ItemList",
+          name: "Projects",
+          itemListElement: data.projects.map((p, n) => ({
+            "@type": "ListItem",
+            position: n + 1,
+            item: {
+              "@type": "CreativeWork",
+              name: p.title,
+              description: p.description,
+              dateCreated: p.year,
+              keywords: p.tags.join(", "),
+              author: { "@id": "https://abdurrehman2.netlify.app/#person" },
+              ...((p.url || p.repo) && { url: p.url || p.repo }),
+              ...(p.repo && { codeRepository: p.repo }),
+            },
+          })),
+        },
+      ]}
+    >
       <div className="page">
         <Eyebrow>02 — Selected work</Eyebrow>
         <h1>Work.</h1>

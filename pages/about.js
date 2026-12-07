@@ -3,7 +3,7 @@ import data from "../data/portfolio.json";
 
 export default function About() {
   return (
-    <Layout title="About">
+    <Layout title="About" description="About Muhammad Abdur Rehman: software engineer working on web development, automation, AI integration, CRM and data dashboards.">
       <div className="page">
         <Eyebrow>01 — About</Eyebrow>
         <h1>Creativity, strategy, and technology.</h1>

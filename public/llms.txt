@@ -1,0 +1,39 @@
+# Muhammad Abdur Rehman
+
+> Software Engineer. Software development professional with a strong foundation in full-stack technologies, automation, and CRM integration. Skilled in building scalable workflows, streamlining processes, and deploying efficient system architectures. Experienced in data-driven digital marketing and SEO-focused content. Committed to continuous learning and delivering impactful, end-to-end solutions in dynamic environments.
+
+## Pages
+
+- [Home](https://abdurrehman2.netlify.app/)
+- [About](https://abdurrehman2.netlify.app/about)
+- [Work](https://abdurrehman2.netlify.app/work)
+- [Resume](https://abdurrehman2.netlify.app/resume)
+- [Contact](https://abdurrehman2.netlify.app/contact)
+- [Full profile in plain text](https://abdurrehman2.netlify.app/llms-full.txt): experience, skills and every project
+
+## Recent projects
+
+- [Baitline](https://abdur4430.github.io/baitline/): An open-source phishing checker. It explains the warning signs in an email, and an AI model on your own computer can give a second opinion. Code: https://github.com/abdur4430/baitline
+- [Latchkey](https://abdur4430.github.io/latchkey/): An open-source security scanner. It finds leaked keys, risky code and unsafe settings, with an optional local AI review. Code: https://github.com/abdur4430/latchkey
+- [Inkling Studio](https://abdurrehman2.netlify.app/work): A sketchbook-style app for chatting with three hand-drawn AI companions by text or voice. It can use AI models that run on your own computer.
+- [Quill Harbor](https://quill-harbor.vercel.app): A Mac and web app for preparing and signing agreements. It can also review contracts with an AI model on your own computer.
+- [Pointwell](https://abdurrehman2.netlify.app/work): A Mac helper that answers questions about a screenshot and points to the right spot. Everything runs on your own computer.
+- [AquaPure Analytics](https://abdurrehman2.netlify.app/work): A water-quality tool that compares several scoring methods and shows how certain each result is.
+- [Agentic Service Studio](https://abdurrehman2.netlify.app/work): A team of AI agents that researches sources and drafts service proposals. A person approves every draft.
+- [Waymark](https://abdurrehman2.netlify.app/work): A mobile guide to World Heritage sites, with a map, trip planning, saved places, and a chat helper.
+- [Swimly](https://abdurrehman2.netlify.app/work): A marketplace for booking private pools, courts, and studios by the hour.
+- [Task TUI](https://abdurrehman2.netlify.app/work): A keyboard-driven task manager for the terminal, with image previews and 35 end-to-end tests.
+- [Nexus](https://github.com/abdur4430/nexus): An AI workspace that runs in the terminal. It has four modes: chat, research with three AI agents, a saved knowledge base, and questions about a codebase.
+- [Kitaab](https://github.com/abdur4430/kitaab): A publishing platform for books and stories from around the world. It has a rich text editor, reader profiles, likes, comments, and 630+ imported books.
+- [CosmosOS](https://github.com/abdur4430/cosmos-os): An interactive 3D star map and solar system with 8,000+ real star positions, plus a guide to space missions.
+- [DispatchPro](https://github.com/abdur4430/dispatch-pro): A truck dispatching platform for managing fleets, drivers, clients, and orders, with a route map that shows live weather.
+- [AsmNexus](https://github.com/abdur4430/asmnexus): A tool that explains, translates, and teaches assembly language across many processor types, using several AI models.
+- [PakDisaster Alert](https://pak-disaster-alert.vercel.app): A live map and dashboard for floods, earthquakes, and weather alerts in Pakistan. Code: https://github.com/abdur4430/pak-disaster-alert
+
+## Contact
+
+- Github: https://github.com/abdur4430
+- LinkedIn: https://www.linkedin.com/in/muhammadrehman2/
+- Twitter: https://twitter.com/abdus4430
+- Blog: https://medium.com/@abdus4430
+- Email: abdus4430@gmail.com
